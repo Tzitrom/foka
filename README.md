@@ -1,7 +1,7 @@
 # Foka
 
-Fóka Legendák alapján készülő játék.
+teso még neve sincs ennek a szarnak
 
-**LE KELL FRISSÍTENED A GODOTOT** legalább 4.7-es verzióra.
+**LE KELL FRISSÍTENED A GODOTOT** legalább 4.8-es verzióra.
 
-Nyisd meg a `demo/project.godot` fájlt Godot 4.7-ben. 
+Nyisd meg a `demo/project.godot` fájlt Godot 4.8-ben. 
